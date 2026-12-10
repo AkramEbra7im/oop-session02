@@ -1,0 +1,16 @@
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\bin\Debug\net10.0\Assignment#6.exe
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\bin\Debug\net10.0\Assignment#6.deps.json
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\bin\Debug\net10.0\Assignment#6.runtimeconfig.json
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\bin\Debug\net10.0\Assignment#6.runtimeconfig.dev.json
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\bin\Debug\net10.0\Assignment#6.dll
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\bin\Debug\net10.0\Assignment#6.pdb
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\obj\Debug\net10.0\Assignment#6.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\obj\Debug\net10.0\Assignment#6.AssemblyInfoInputs.cache
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\obj\Debug\net10.0\Assignment#6.AssemblyInfo.cs
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\obj\Debug\net10.0\Assignment#6.csproj.CoreCompileInputs.cache
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\obj\Debug\net10.0\Assignment#6.dll
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\obj\Debug\net10.0\refint\Assignment#6.dll
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\obj\Debug\net10.0\Assignment#6.pdb
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\obj\Debug\net10.0\Assignment#6.genruntimeconfig.cache
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\obj\Debug\net10.0\ref\Assignment#6.dll
+D:\Route\Assignments\Assignment#6_sol\Assignment#6\obj\Debug\net10.0\Assignme.C83F53AC.Up2Date
